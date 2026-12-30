@@ -1,0 +1,24 @@
+One 24-Cell Overlap Linearly Stabilizes 4D Checkerboard Fourier Pairs, While Sub-Unit Gaps Allow Aperiodicity
+Version 1. Third-party attribution and origin of shared auxiliary Lean developments.
+
+Copyright (C) Dave Goel 2026--now. All rights reserved.
+
+Third-party Apache-2.0 component (Part 8):
+The exception to the reservation of rights is
+lean/part8_first_shell_rigidity/ShellRigidity/Solid.lean.
+That file is a modified extract of MathlibExt/Geometry/ThreePointPackingBound.lean,
+copyright 2026 Skyler Niedzielski, from ChironTheCentaur/rh-lab-haberman-tataru-c1-calderon-3d,
+revision 540ecb8029d9150de5b713d8441e09ab0da23bf1:
+https://github.com/ChironTheCentaur/rh-lab-haberman-tataru-c1-calderon-3d/blob/540ecb8029d9150de5b713d8441e09ab0da23bf1/MathlibExt/Geometry/ThreePointPackingBound.lean
+The extract changes the imports and namespace, adapts antidiagonal notation, and
+exposes the finite Gram formula. Its Apache License 2.0 and original notice are in
+lean/part8_first_shell_rigidity/third_party/calderon/LICENSE and
+lean/part8_first_shell_rigidity/third_party/calderon/NOTICE.
+
+Shared prior developments by Dave Goel:
+Part 7 (lean/part7_24cell_stability/Cell/Poisson.lean) and Part 8
+(lean/part8_first_shell_rigidity/) incorporate supporting lattice, Fourier gap,
+one-ball, and Schwartz summation results from Dave Goel's Lean developments on
+the four-dimensional checkerboard lattice and high-density Fourier gaps.
+
+Lean, Mathlib, and their dependencies retain their own licenses.

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "Cell.theorem_one",
+    "Cell.theorem_two",
+    "Cell.diffraction_limits",
+    "Cell.rotated_sharpness",
+    "Cell.lattice_pair"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,43 @@
+paper	declaration	status	scope	comparator
+Theorem 1	Cell.theorem_one	PROVED	For positive translation-bounded measures with γ̂ = ν/2 in cycles and both origin masses at least one, at each D > 0 the two origin excesses plus both squared-distance integrals over the centered closed ball are at most C(D) times E. Here E is the integral against ν of the overlap fraction h minus one. E = 0 characterizes the combs. Sharpness holds for D ≥ √2.	yes
+Theorem 2	Cell.theorem_two	PROVED GIVEN OneBall	For translation-bounded counting measures with μ̂ = δ₀/2 on the open unit ball, unless isometric to the checkerboard, every normalized diffraction ν has mass ≥ η in each oriented region of frequencies of norm ≥ 1 satisfying ξ·Ou ≤ 1−η for all 24 dual unit vectors. Vanishing of μ̂ near one such region forces rigidity under the same gap.	yes
+Theorem 2, limits and support	Cell.diffraction_limits	PROVED	For counting measures bounded on unit balls, normalize the ordered differences including the diagonal by half the ball volume. A vague limit γ exists along a subsequence of balls growing at limiting density one half. Every such limit with ν = 2γ̂ gives a pair and the support inclusion. The exact open unit gap implies density one half for arbitrary centers.	yes
+Theorem 1, rotations	Cell.rotated_sharpness	PROVED	For 0 < θ ≤ 1/4 and D ≥ √2, first-plane rotation gives combs with 0 < E = ∫h dν − 1 ≤ 3072θ². The sum of squared distances to the fixed checkerboard over all rotated physical sites with norm ≤ D is at least θ².	yes
+Theorem 1, witness	Cell.lattice_pair	PROVED	The unweighted checkerboard comb and its dual are translation bounded, have unit origin masses, and satisfy γ̂ = ν/2 in cycles.	yes
+Inequality (1)	Cell.stability	PROVED	For every D > 0, the constant in (1) works for all admissible pairs.	no
+Zero excess	Cell.equality_case	PROVED	For the stated pairs, E vanishes precisely on the two unweighted combs.	no
+Sharp order	Cell.sharp	PROVED	Multiplying both combs by the same factor just above one gives arbitrarily small positive E and loss ≥ cE on every centered closed ball including the atom at zero.	no
+Equation (3)	Cell.Pair.energy_identity	PROVED	E = ∫h dν − 1 is the integral against γ minus one unit atom of the squared modulus of the Fourier transform of the cell indicator divided by the cell volume before squaring.	no
+Equation (9)	Cell.Pair.smooth_energy_lower	PROVED	The normalized overlap h, the overlap volume divided by the cell volume, is smoothed by the specified autocorrelation probability. Its integral against ν is at least one and its dual-lattice sum equals one at every positive scale.	no
+Phase kernel	Cell.exists_phaseKernel	PROVED	A compactly supported even kernel with value one at zero, quadratic loss, and Fourier weight bounded below by c/(1 + norm)¹⁰ gives the phase identity (4) for every admissible pair.	no
+Equation (5)	Cell.secondDifference_le_total	PROVED	Schwartz tests and fixed dual shifts, with an integrable weight admitting the prescribed polynomial lower bound.	no
+Equation (7)	Cell.all_directions	PROVED	For each 0 < r < 1/10, the mass estimate holds at all 24 dual unit vectors with a constant independent of the pair.	no
+Equation (12)	Cell.Slice.expansion	PROVED	At the first coordinate facet the actual overlap has a cubic remainder when absolute depth plus tangent norm is at most 1/100.	no
+Equation (11)	Cell.Slice.axial_tangential	PROVED	For all sufficiently small positive smoothing scales both losses hold with common constants at the first coordinate vector.	no
+Vertex bounds	Cell.vertex_h	PROVED	Size to fourth order and local Lipschitz constant to third order on every second-shell ball of radius at most 3/100.	no
+Equation (13)	Cell.vertex_smoothing	PROVED	The size and variation estimates in vertex_h give the Taylor and outer estimates for the concrete smoothing.	no
+Equation (6), local mass	Cell.Estimates.mass_estimate	PROVED	For each admissible phase kernel and p equal to zero, a dual unit or a dual second-shell point, the cutoff mass error from one plus the cutoff integral of squared distance to p is at most C(E+T), with T the weighted phase cost.	no
+Equation (6), first moments	Cell.Absorption.first_moments_of_symmetry	PROVED	For symmetric reciprocal measures and a smooth radial cutoff, the localized first moment of x−p equals λp at each dual unit. At a vertex the error from λp is bounded by a constant times the phase cost T.	no
+Positive diffraction	Cell.positive_diffraction	PROVED	For each density-one-half counting limit the Fourier partner is unique among positive translation-bounded measures.	no
+Vague extraction	Cell.clusterExistence	PROVED	Given a translation-bounded counting measure and growing balls with density tending to one half, the normalized autocorrelations have a vaguely convergent subsequence.	no
+Density	Cell.uniform_density	PROVED	The identity μ̂ = δ₀/2 on the open unit ball gives density one half in expanding balls with arbitrary centers.	no
+Patch detection	Cell.patchDetection	PROVED	Absence of a good patch forces a uniform lower bound on the limiting physical deviation at the specified scale.	no
+Patch recognition	Cell.patch_recognition	PROVED	At the exact gap a sufficiently accurate large patch yields a ball with the prescribed neighbor tolerance.	no
+Transfer of tests	Cell.testTransfer	PROVED	At limiting density one half, normalize the ordered difference sums by half the ball volume. Open-set silence and the identity μ̂ = δ₀/2 on the open unit ball pass to the limit γ.	no
+Central peak	Cell.central_peak	PROVED	For limits γ of ordered difference sums divided by half the ball volume at limiting density one half, ν = 2γ̂ has mass at least one at zero.	no
+Support inclusion	Cell.Diffraction.supportConclusion	PROVED	Each open set silent for the configuration has zero diffraction mass. No gap is required.	no
+Gap in diffraction	Cell.Diffraction.restrict_unit_ball	PROVED	If μ̂ = δ₀/2 on the open unit ball, the restriction there of ν = 2γ̂ is δ₀. The ordered differences defining γ are divided by half the ball volume.	no
+Transitivity	Cell.Symmetry.transitive	PROVED	Orthogonal symmetries of the cell act transitively on its 24 unit normals.	no
+Volume	Cell.volume_V	PROVED	Lebesgue volume of the reciprocal Voronoi cell is one half.	no
+Unit count	Cell.ncard_U	PROVED	The dual lattice has exactly 24 unit vectors.	no
+Voronoi cell	Cell.mem_V_iff_forall_dist_le	PROVED	V is the closed Voronoi cell of the dual lattice.	no
+Tiling	Cell.tsum_h_sub_dual	PROVED	The dual translates of h, the intersection volume of V and its translate divided by the volume of V, sum to one at every point.	no
+Symmetry averaging	Cell.stability_iff_symmetric	PROVED	Averaging over the finite cell symmetries preserves the stability problem.	no
+Rotated excess	Cell.rotated_excess_eq_sum	PROVED	For every orthogonal image of the dual comb only the original unit shell contributes to the excess.	no
+Physical displacement	Cell.planeRotation_dev_ge_sq	PROVED	If 0 < θ ≤ 1/4 and D ≥ √2, the physical squared-distance integral is at least θ².	no
+Cubic density remainder	Cell.uniform_count_error_of_gap	PROVED	When μ̂ = δ₀/2 on the open unit ball, the error from half the volume is bounded by C(1 + R³) for every closed ball of positive radius R, uniformly in the center and the counting measure.	no
+Covering	Cell.uniform_covering	PROVED	One finite radius suffices to meet every counting configuration with the exact open unit gap at every center.	no
+Equation (8)	Cell.IsPhaseKernel.phase_bound_all_radii	PROVED	For all radii strictly between zero and one tenth, the second-moment coefficient is independent of radius.	no
+Phase weight, upper bound	Cell.PhaseBump.weight_upper	PROVED	The dyadic construction has the matching upper bound by a constant times (1 + ‖z‖)⁻¹⁰.	no
+Cube truncation	Cell.Slice.cube_error	PROVED	For the octahedral slices of (12) the cube constraints discard volume at most cubic in the depth plus tangential norm.	no
+Checkerboard test	Cell.checkerboard_regular	PROVED	The unweighted checkerboard counting measure satisfies μ̂ = δ₀/2 on the open unit ball, has bounded local counts and a regular ball for every positive radius and tolerance in (0,1].	no

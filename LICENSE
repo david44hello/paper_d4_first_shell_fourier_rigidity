@@ -1,0 +1,10 @@
+Copyright (C) Dave Goel 2026--now. All rights reserved for new Lean work and documentation.
+
+The manuscript has separate terms. Existing grants for prior material and
+third-party licenses are unaffected.
+
+The modified extract in lean/part8_first_shell_rigidity/ShellRigidity/Solid.lean
+retains its Apache-2.0 license. Its license text and original notice are in
+lean/part8_first_shell_rigidity/third_party/calderon/LICENSE and
+lean/part8_first_shell_rigidity/third_party/calderon/NOTICE. See NOTICE for its
+source and the scope of the adaptation.

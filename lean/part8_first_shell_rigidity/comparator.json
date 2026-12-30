@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "ShellRigidity.theorem_one",
+    "ShellRigidity.theorem_two",
+    "ShellRigidity.theorem_three",
+    "ShellRigidity.gaussian_consequence",
+    "ShellRigidity.checker_attainment"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
